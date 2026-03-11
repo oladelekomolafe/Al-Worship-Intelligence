@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For smooth page transitions and beautiful component mount animations"
+  "recharts": "To render beautiful, responsive charts for the dashboard"
+  "date-fns": "For elegant date and time formatting"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without style conflicts"
+
+images: []
+
+notes:
+  - Application uses a clean, minimal professional aesthetic.
+  - Relying on the @workspace/api-client-react package for API hooks.
+  - Currently mocking standard dashboard data around the single available /healthz endpoint to showcase a complete frontend architecture.
